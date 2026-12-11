@@ -4,7 +4,7 @@ from Pre_Training.util import Decoder
 from Pre_Training.Pre_Config import Config
 
 cfg=Config()
-CKPT=r"C:\Users\Devi Prasad\OneDrive\Documents\prep\Machine learning\Lyra\best_sft.pt"
+CKPT=r"C:\Users\Devi Prasad\OneDrive\Documents\prep\Machine learning\Lyra\sft_model.pt"
 TOKENIZER="my_tokenizer/tokenizer.json"
 
 SYS,USER,ASSIST,EOS=50257,50258,50259,50256 #these are the token number of the special tokens
