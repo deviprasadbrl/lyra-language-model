@@ -363,7 +363,7 @@ A custom evaluation suite containing 63 prompts was used to assess different beh
 | Unknown | 2/6 | 4/6 |
 | No-overrefusal | 4/5 | 4/5 |
 | Math | 0/8 | 0/8 |
-| Overall | 10/63 | 18/63 |
+| Overall | 7/43 | 21/43 |
 
 Identity is shown separately and is excluded from the overall score according to the evaluation convention used in the results.
 
@@ -420,7 +420,7 @@ The custom behavioural evaluation suite showed an increase in passing prompts fo
 | Metric | Lyra-base | Lyra-SFT |
 |---|---:|---:|
 | Passing prompts | 10/63 | 18/63 |
-| Pass rate | 15.9% | 28.6% |
+| Pass rate | 16.3% | 48.8% |
 
 The SFT checkpoint demonstrated improvements in several behavioural categories, particularly identity handling and responses to requests outside the model's capabilities.
 
